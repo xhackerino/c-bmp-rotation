@@ -1,6 +1,3 @@
-//
-// Created by Ilya @yurnerox Rakin on 26.10.22.
-//
 #include "image.h"
 #include <stdint.h>
 #include <stdlib.h>

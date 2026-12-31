@@ -1,7 +1,3 @@
-//
-// Created by Ilya @yurnerox Rakin on 26.10.22.
-//
-
 #include "image.h"
 
 struct image rotate_90(struct image const *img) {

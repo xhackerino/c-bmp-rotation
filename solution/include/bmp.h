@@ -1,7 +1,3 @@
-//
-// Created by Ilya @yurnerox Rakin on 26.10.22.
-//
-
 #ifndef IMAGE_TRANSFORMER_BMP_H
 #define IMAGE_TRANSFORMER_BMP_H
 

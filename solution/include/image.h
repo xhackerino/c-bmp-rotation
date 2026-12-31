@@ -1,7 +1,3 @@
-//
-// Created by Ilya @Ilya @yurnerox Rakin Rakin on 26.10.22.
-//
-
 #ifndef IMAGE_TRANSFORMER_IMAGE_H
 #define IMAGE_TRANSFORMER_IMAGE_H
 

@@ -1,6 +1,3 @@
-//
-// Created by Ilya @yurnerox Rakin on 26.10.22.
-//
 #include "bmp.h"
 #include <stdint.h>
 #include <stdio.h>
